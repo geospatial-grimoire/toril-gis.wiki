@@ -1,0 +1,1 @@
+Toril GIS is a part of [Geospatial Grimoire](https://www.geospatial-grimoire.com/), a community of cartographers, researchers, and enthusiasts united by a passion for geospatial technologies and the creation of imaginary worlds.
