@@ -1,6 +1,6 @@
-<img width="300" alt="grimoire-logo-h64" src="https://github.com/user-attachments/assets/6d93ab36-7059-4ebb-85a6-27fba93598c9" />
 
 Welcome to the **Toril GIS wiki**!
 
-Here you will find documentation related to the Toril GIS project. Currently, it's **under active development**. Please, come back later.
+This wiki is the official documentation for the **Toril GIS** project, a highly detailed, interactive digital atlas of the Forgotten Realms for use in QGIS.
 
+The project provides a comprehensive geospatial database of Toril in a single GeoPackage file. It is designed to be a powerful tool for Dungeon Masters, lore enthusiasts, and digital cartographers.
