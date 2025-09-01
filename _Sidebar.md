@@ -1,7 +1,7 @@
 * [[Home]]
 ---
 * **Getting Started**
-  * [[Installation]]
+  * [[First-Time Setup]]
   * [[FAQ]]
   * [[Feedback]]
 
