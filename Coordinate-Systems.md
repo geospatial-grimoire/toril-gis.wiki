@@ -2,7 +2,7 @@ To accurately map a world like Toril, you need a **Coordinate Reference System (
 
 ### **1. The Map You See (Map Window CRS)**
 
-The main map view in your QGIS project is displayed in a PCS using the **Patterson projection**. Why? Because a flat map (PCS) allows QGIS to maintain a consistent scale. This is critical for the map's "smart" styling to work correctly — ensuring that icons, labels, and symbols appear at the right size and don't disappear as you move around the map. This system uses the **FRIA Prime Meridian** as its technical baseline. This meridian is an internal reference point based on the prime meridian used in the original *Forgotten Realms Interactive Atlas*, ensuring all our data aligns with those foundational maps.
+The main map view in your QGIS project is displayed in a PCS using the **Patterson projection**. Why? Because a flat map (PCS) allows QGIS to maintain a consistent scale. This is critical for the map's "smart" styling to work correctly — ensuring that icons, labels, and symbols appear at the right size and don't disappear as you move around the map. This system uses the **FRIA Prime Meridian** as its technical baseline. This meridian is an internal reference point based on the prime meridian used in the original [Forgotten Realms Interactive Atlas](https://github.com/geospatial-grimoire/toril-gis/wiki/Data-Sources#forgotten-realms-interactive-atlas).
 
 ### **2. The Coordinates You Use (Displayed Coordinates CRS)**
 
