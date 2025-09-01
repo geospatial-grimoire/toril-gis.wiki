@@ -5,6 +5,10 @@
   * [[FAQ]]
   * [[Feedback]]
 
+* **Sources & Lore**
+  * [[Data Sources]]
+  * [[Edition Compatibility]]
+
 * **Using the Map in QGIS**
   * [[Exploring the Map]]
   * [[Working with Layers & Styles]]
@@ -21,14 +25,10 @@
   * [[Terrain Model]]
   * [[Photorealistic Basemap]]
 
-* **Sources & Lore**
-  * [[Data Sources]]
-  * [[Licensing & Policy]]
-  * [[Canon & Editions]]
-
 * **Contributing**
-  * [[How to Contribute]] (единственная страница, приглашающая к диалогу)
+  * [[How to Contribute]]
 
 * **About**
   * [[Roadmap]]
+  * [[Usage Terms]]
   * [[Acknowledgements]]
