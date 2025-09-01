@@ -25,9 +25,6 @@
   * [[Terrain Model]]
   * [[Photorealistic Basemap]]
 
-* **Contributing**
-  * [[How to Contribute]]
-
 * **About**
   * [[Roadmap]]
   * [[Usage Terms]]
