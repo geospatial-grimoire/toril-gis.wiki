@@ -31,4 +31,5 @@
 * **About**
   * [[Roadmap]]
   * [[Usage Terms]]
+  * [[How to Contribute]]
   * [[Acknowledgements]]
