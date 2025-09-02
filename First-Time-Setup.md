@@ -1,0 +1,1 @@
+This article will guide you through the initial setup process, from downloading the project files and installing the required QGIS software to opening the map for the first time. Follow these step-by-step instructions to ensure everything works correctly.
