@@ -1,0 +1,1 @@
+Once you're comfortable with basic navigation, this page introduces you to the more powerful tools QGIS offers for exploring Toril. Learn how to use the Measure Tool to calculate accurate travel distances, search for specific locations using the Attribute Table, and get more out of the rich data embedded in the map.
