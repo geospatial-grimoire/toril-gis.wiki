@@ -1,0 +1,1 @@
+Toril GIS is a community-driven project that welcomes contributions. This guide provides instructions for those who wish to help, from reporting errors to submitting new data.
