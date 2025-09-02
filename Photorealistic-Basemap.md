@@ -1,0 +1,1 @@
+The project includes a photorealistic satellite-style basemap for a more immersive view of Toril. This page details how this basemap was generated.
