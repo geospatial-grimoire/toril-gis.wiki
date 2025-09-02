@@ -1,1 +1,1 @@
-Here you will find a detailed dictionary of every map layer available in the project. Each layer's entry describes its purpose, the meaning of its attributes (fields), and provides examples of the data it contains.
+This page serves as a high-level guide to the map layers available in Toril GIS. Each entry provides a summary of a layer's content and purpose, helping you quickly understand what geographic features are included and where to find them in the QGIS layer panel.
