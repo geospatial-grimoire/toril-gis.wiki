@@ -1,0 +1,1 @@
+Your feedback is crucial for improving Toril GIS. This page explains the best ways to share your thoughts, report bugs, or suggest new features.
