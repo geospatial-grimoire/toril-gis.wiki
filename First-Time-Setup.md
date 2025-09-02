@@ -1,1 +1,1 @@
-This article will guide you through the initial setup process, from downloading the project files and installing the required QGIS software to opening the map for the first time. Follow these step-by-step instructions to ensure everything works correctly.
+This article will guide you through the entire initial process, from downloading the project and installing QGIS to opening the map for the first time. Follow these step-by-step instructions to get everything running, and learn the basic controls for navigation, such as how to pan, zoom, and identify features on the map.
