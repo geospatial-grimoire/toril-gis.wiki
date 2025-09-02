@@ -1,0 +1,1 @@
+The Toril GIS project includes several custom variables that allow for advanced customization of styles and labels. This page is for advanced users who want to understand what these variables are and how to modify them.
