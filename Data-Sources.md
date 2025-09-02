@@ -1,4 +1,4 @@
-The Toril GIS project aims to be an accurate and lore-faithful cartographic resource. We use a "foundation-first" approach: we start with a primary global source, place it within a precise, lore-based coordinate system (see [[Coordinate Systems]]), and then enrich this foundation with details from other official and community materials. As a core principle, every feature is attributed to its origin in the `source` data field.
+The Toril GIS project aims to be an accurate and lore-faithful cartographic resource. We use a "foundation-first" approach: we start with a primary global source, place it within a precise, lore-based [coordinate system](https://github.com/geospatial-grimoire/toril-gis/wiki/Coordinate-Systems), and then enrich this foundation with details from other official and community materials. As a core principle, every feature is attributed to its origin in the `source` data field.
 
 ## Primary Surface Reference
 
