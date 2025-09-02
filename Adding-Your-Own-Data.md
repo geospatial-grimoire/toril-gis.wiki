@@ -1,0 +1,1 @@
+This page provides instructions on how to add your own homebrew locations to the map. Learn how to create custom layers for your party's headquarters, hidden dungeons, or other points of interest.
