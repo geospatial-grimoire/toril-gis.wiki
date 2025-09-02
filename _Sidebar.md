@@ -12,6 +12,7 @@
 * **The Data Model**
   * [[Overview]]
   * [[Layer Reference]]
+  * [[Attrribute Reference]]
   * [[Coordinate Systems]]
 
 * **Using the Map in QGIS**
