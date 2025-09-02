@@ -1,0 +1,1 @@
+Here you will find a detailed dictionary of every map layer available in the project. Each layer's entry describes its purpose, the meaning of its attributes (fields), and provides examples of the data it contains.
