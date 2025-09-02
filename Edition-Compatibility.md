@@ -1,0 +1,1 @@
+The lore of the Forgotten Realms has evolved across its rich history in different D&D editions. This page explains the methodology Toril GIS uses to effectively synthesize information from all canonical sources. It details how data from various eras is integrated to create a single, cohesive, and comprehensive cartographic resource for the setting.
