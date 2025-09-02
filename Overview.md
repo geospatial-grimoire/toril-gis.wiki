@@ -1,0 +1,1 @@
+This article provides a high-level overview of the project's data structure. It explains the relationship between the GeoPackage file, the internal data tables, and the layers you see in QGIS, giving you a conceptual understanding of how everything fits together.
