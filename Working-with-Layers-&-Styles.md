@@ -1,0 +1,1 @@
+The interactivity of Toril GIS comes from its layers. This article explains how to toggle layers on and off to customize your view, switch between different map styles, and understand the symbology.
