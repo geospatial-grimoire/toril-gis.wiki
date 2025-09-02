@@ -10,4 +10,4 @@ For the vast, world-spanning caverns of the Underdark, the primary reference is 
 
 ## Future Data Integration
 
-While the primary source maps provide a solid foundation, the project aims to further enhance the map with details from a wider range of supplementary sources. Future development will focus on integrating information from official TSR and Wizards of the Coast sourcebooks, campaign settings, and adventure modules. Additionally, valuable community resources like the Forgotten Realms Wiki and the official novels could be used to add finer details and cross-reference information not found on the primary maps.
+Future development will focus on integrating information from officialsourcebooks, campaign settings, and adventure modules. Additionally, valuable community resources like the Forgotten Realms Wiki and the official novels could be used to add finer details and cross-reference information not found on the primary maps.
