@@ -1,0 +1,1 @@
+This guide walks you through the process of creating high-quality, printable maps for your gaming table. Learn how to use the QGIS Print Layout feature to design custom maps, add titles, and export them as images or PDFs.
