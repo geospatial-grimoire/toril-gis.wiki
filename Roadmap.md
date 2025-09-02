@@ -1,0 +1,1 @@
+Here you can find the development roadmap for the Toril GIS project. This page outlines our long-term goals, planned features for upcoming releases, and current priorities.
