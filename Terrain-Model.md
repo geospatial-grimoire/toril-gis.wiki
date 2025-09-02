@@ -1,0 +1,1 @@
+This article describes the digital **elevation model (DEM)** used to generate the terrain relief and contour lines for Toril. It explains the source of the terrain data and how it can be used for advanced analysis and visualization.
