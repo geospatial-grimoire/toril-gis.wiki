@@ -1,0 +1,1 @@
+Here you will find a detailed data dictionary for the attribute tables of all layers. This reference explains the meaning, data type, and possible values for each field.
