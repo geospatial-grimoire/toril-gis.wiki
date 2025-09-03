@@ -4,7 +4,7 @@ To accurately map a world like Toril, you need a **Coordinate Reference System (
 
 The main map view in QGIS uses the **Patterson projection**. Using a PCS is essential for maintaining a consistent map scale, which allows the project's "smart" styling to function correctly. This ensures that icons, labels, and symbols resize properly and remain visible as you zoom and pan across the map (see [[Working with Layers & Styles]]).
 
-We specifically chose the Patterson projection for its visual similarity to the common form of Plate Carrée (in which the grid of parallels and meridians forms squares), the projection used in most of the original source maps. This allows us to preserve the familiar shapes and proportions of the continents as they were originally depicted, providing a faithful yet technically robust visualization. For its technical foundation, Patterson PCS uses the FRIA Prime Meridian, an internal reference line derived from the original [Forgotten Realms Interactive Atlas](https://github.com/geospatial-grimoire/toril-gis/wiki/Data-Sources#primary-surface-reference).
+We specifically chose the Patterson projection for its visual similarity to the common form of Plate Carrée (in which the grid of parallels and meridians forms squares), the projection used in most of the original source maps. This allows us to preserve the familiar shapes and proportions of the continents as they were originally depicted. Our Patterson PCS uses the FRIA Prime Meridian, an internal reference line derived from the original [Forgotten Realms Interactive Atlas](https://github.com/geospatial-grimoire/toril-gis/wiki/Data-Sources#primary-surface-reference).
 
 ### **2. The Coordinates You Use (Displayed Coordinates CRS)**
 
@@ -24,6 +24,6 @@ You don't need to worry about these different systems, as the QGIS project file 
 | **Toril GCS (Myth Drannor)** | The coordinates you read | Myth Drannor | For lore-friendly coordinates that you can use. |
 | **Toril GCS** | How data is stored | FRIA | For technical alignment with the original source maps. |
 
-To learn more about the technical details of Toril GIS's coordinate systems, please read our in-depth blog post: **[Crafting Coordinate Systems for Faerûn and Beyond](https://www.geospatial-grimoire.com/blog/2024/11/09/crafting-coordinate-systems-for-faerun-and-beyond.html)**.
+To learn more about the technical details of Toril GIS's coordinate systems, please read our in-depth blog post: [Crafting Coordinate Systems for Faerûn and Beyond](https://www.geospatial-grimoire.com/blog/2024/11/09/crafting-coordinate-systems-for-faerun-and-beyond.html).
 
 For detailed examination and customization, the WKT-CRS definition files for all systems are available in the [Toril GIS repository on GitHub](https://github.com/geospatial-grimoire/toril-gis/tree/main/config/crs).
